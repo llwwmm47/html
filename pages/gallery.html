@@ -3,15 +3,32 @@
 <head>
   <meta charset="utf-8">
   <title>Галерея</title>
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <h1>Моя галерея</h1>
+  <h1 id="main-title">Галерея</h1>
 
-  <img src="../photo/dog.jpg" alt="Моя собака" width="200">
-  <img src="../photo/cat.jpg" alt="Мой кот" width="200">
-  <img src="../photo/team.jpg" alt="Любимая команда" width="200">
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="../photo/car.jpg" alt="Моя машина" width="200">
+      <p>Моя машина</p>
+    </div>
+    <div class="gallery-item">
+      <img src="../photo/dog.jpg" alt="Моя собака" width="200">
+      <p>Моя собака</p>
+    </div>
+    <div class="gallery-item">
+      <img src="../photo/house.jpg" alt="Мой дом" width="200">
+      <p>Мой дом</p>
+    </div>
+  </div>
 
-  <br><br>
-  <a href="../index.html">Вернуться на главную</a>
+  <h2 class="section-title">Навигация</h2>
+  <nav>
+    <ul>
+      <li><a href="../index.html">Главная</a></li>
+      <li><a href="contact.html">Контакты</a></li>
+    </ul>
+  </nav>
 </body>
 </html>

@@ -1,0 +1,81 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+/* Главный заголовок */
+#main-title {
+  color: #3333cc;
+  text-align: center;
+}
+
+/* Фото */
+#my-photo {
+  border: 3px solid #3333cc;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Абзац про себя */
+.about-me {
+  width: 60%;
+  margin: 10px auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* Заголовки секций (например, Навигация) */
+.section-title {
+  text-align: center;
+  color: #3333cc;
+}
+
+/* Навигация */
+nav ul {
+  list-style-type: none;
+  text-align: center;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3333cc;
+  font-weight: bold;
+}
+.gallery {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.gallery img {
+  border: 2px solid #3333cc;
+  border-radius: 8px;
+  margin: 10px;
+}
+.gallery {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.gallery-item {
+  display: inline-block;
+  margin: 10px;
+  text-align: center; /* подписи под картинками по центру */
+}
+
+.gallery-item img {
+  border: 2px solid #3333cc;
+  border-radius: 8px;
+}
+
+.gallery-item p {
+  margin-top: 5px;
+  font-weight: bold;
+  color: #3333cc;
+}
